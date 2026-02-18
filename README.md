@@ -29,7 +29,7 @@ Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines
 *Desenvolvimento de sistema de busca semântica em documentos locais usando LLMs.*
 * **Destaque:** Implementação de Vector Databases e recuperação de informação contextualizada.
 * **Tech Stack:** LangChain, Ollama, ChromaDB, Python.
-* **Status:** 🏗️ Em desenvolvimento (Início em 19/02).
+* **Status:** 🏗️ Em desenvolvimento (Início em 18/02).
 
 ---
 
