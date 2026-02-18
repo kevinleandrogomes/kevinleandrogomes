@@ -1,20 +1,38 @@
 # Olá, eu sou o Kevin Leandro Gomes! 👋
 
-## 🚀 Estudante de IA & Ciência de Dados | 24 anos | João Pessoa, PB
-Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines e modelos de IA Generativa.
+### 🚀 Estudante de IA & Ciência de Dados | 24 anos | João Pessoa, PB
+Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines e o desenvolvimento de modelos de IA Generativa com foco em RAG.
 
-### 🛠️ Tecnologias e Ferramentas
+---
+
+## 🛠️ Tecnologias e Ferramentas
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-
-### 📁 Projetos em Destaque
-- **[Pipeline Censo Escolar 2024](https://github.com/kevinleandrogomes/censo-escolar-pipeline-etl):** ETL automatizado com **Airflow** e **Docker** para processar microdados do INEP e gerar métricas educacionais.
-- **[Otimização de Gradiente Descendente](link-do-repo):** Implementação de algoritmos de Machine Learning focada em performance matemática.
-- **[Análise Técnica de Hardware](link-do-repo):** Análise de dados aplicada a componentes de PC (RTX 2060/B450) e performance em games.
+![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Generative AI](https://img.shields.io/badge/GenAI-FF6F61?style=for-the-badge&logo=google-gemini&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-Robot?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
-📫 **Como me encontrar:**
-[LinkedIn](https://www.linkedin.com/in/kevin-leandro-8b02b7230/) | [E-mail](kevinlgomes@gmail.com)
+
+## 📂 Projetos em Destaque
+
+### 📊 [Pipeline Censo Escolar 2024](https://github.com/kevinleandrogomes/censo-escolar-pipeline-etl)
+*Pipeline de Engenharia de Dados completo para processamento de microdados educacionais.*
+* **Destaque:** Orquestração automatizada com **Airflow** e visualização de 16 métricas críticas no **Metabase**.
+* **Tech Stack:** Python, Docker, PostgreSQL, Metabase.
+* **Status:** ✅ Concluído.
+
+### 🤖 [Assistente de IA Generativa (RAG)](https://github.com/kevinleandrogomes/ia-rag-assistente)
+*Desenvolvimento de sistema de busca semântica em documentos locais usando LLMs.*
+* **Destaque:** Implementação de Vector Databases e recuperação de informação contextualizada.
+* **Tech Stack:** LangChain, Ollama, ChromaDB, Python.
+* **Status:** 🏗️ Em desenvolvimento (Início em 19/02).
+
+---
+
+## 📫 Como me encontrar:
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-leandro-8b02b7230)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinlgomes@gmail.com)
