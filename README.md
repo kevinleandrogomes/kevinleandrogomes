@@ -11,6 +11,7 @@ Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=Metabase&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/GenAI-FF6F61?style=for-the-badge&logo=google-gemini&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-Robot?style=for-the-badge&logo=openai&logoColor=white)
