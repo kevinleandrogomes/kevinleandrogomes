@@ -13,6 +13,9 @@ Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=Metabase&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-31333E?style=for-the-badge&logo=chroma&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/GenAI-FF6F61?style=for-the-badge&logo=google-gemini&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-Robot?style=for-the-badge&logo=openai&logoColor=white)
 
@@ -26,11 +29,12 @@ Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines
 * **Tech Stack:** Python, Docker, PostgreSQL, Metabase.
 * **Status:** ✅ Concluído.
 
-### 🤖 [Assistente de IA Generativa (RAG)](https://github.com/kevinleandrogomes/ia-rag-assistente)
-*Desenvolvimento de sistema de busca semântica em documentos locais usando LLMs.*
-* **Destaque:** Implementação de Vector Databases e recuperação de informação contextualizada.
-* **Tech Stack:** LangChain, Ollama, ChromaDB, Python.
-* **Status:** 🏗️ Em desenvolvimento (Início em 18/02).
+### 🤖 [Assistente de IA Generativa (RAG)](https://github.com/kevinleandrogomes/RAG-Local-Llama3-LangChain)
+*Sistema de Retrieval-Augmented Generation (RAG) para consulta técnica de documentos com memória contextual.*
+* **Destaque:** Implementação de arquitetura Conversational RAG com memória de chat, utilizando LCEL (LangChain Expression Language) para orquestração modular.
+* **Performance Local:** Otimizado para execução em GPU (NVIDIA RTX 2060) com Llama 3 (8B), garantindo privacidade total e soberania de dados.
+* **Tech Stack:** Python, LangChain, Ollama, ChromaDB, Streamlit.
+* **Status:** ✅ Concluído.
 
 ---
 
