@@ -1,6 +1,6 @@
 # Olá, eu sou o Kevin Leandro Gomes! 👋
 
-### 🚀 Graduado (Bacharel) em Ciência de Dados e IA | 25 anos | João Pessoa, PB
+### 🚀 Bacharel em Ciência de Dados e IA | 25 anos | João Pessoa, PB
 Atualmente focado em arquiteturas de dados escaláveis, automação de pipelines e o desenvolvimento de modelos de IA Generativa com foco em RAG.
 
 ---
